@@ -4,7 +4,7 @@ Finished apps to download. Android 8.0 or newer, no ads, and they work without i
 
 | App | What it is | Download |
 |---|---|---|
-| **Little Worlds** 0.8 | For children from 1 to 5: farm and night animals, egg games in English, French and Russian, two coloring books, drawing | [little-worlds.apk](https://github.com/PhilipCripe/android-apps/releases/download/little-worlds-0.8/little-worlds.apk) |
+| **Little Worlds** 0.9 | For children from 1 to 5: farm and night animals, egg games in English, French and Russian, two coloring books, drawing | [little-worlds.apk](https://github.com/PhilipCripe/android-apps/releases/download/little-worlds-0.9/little-worlds.apk) |
 | **French Language Quacker** 0.5 | French, A1 to C2, from Russian or English | [french-language-quacker.apk](https://github.com/PhilipCripe/android-apps/releases/download/language-quacker-0.5/french-language-quacker.apk) |
 | **Russian Language Quacker** 0.5 | Russian, A1 to C2, from English or French | [russian-language-quacker.apk](https://github.com/PhilipCripe/android-apps/releases/download/language-quacker-0.5/russian-language-quacker.apk) |
 | **Ukrainian Language Quacker** 0.5 | First Ukrainian lessons, from English or French, read by the phone's own voice | [ukrainian-language-quacker.apk](https://github.com/PhilipCripe/android-apps/releases/download/language-quacker-0.5/ukrainian-language-quacker.apk) |
