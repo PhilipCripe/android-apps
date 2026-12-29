@@ -1,0 +1,46 @@
+LICENSE: LITTLE WORLDS AND LANGUAGE QUACKER
+Version 1, 29 December 2026
+
+This is not an open-source license. All rights not given here are reserved.
+
+1. THE COLORING BOOKS
+"Dewey the Water Cycle" (also titled "The Little Drop's Big Journey") and
+"While You Sleep", with all their pages, covers, characters and texts, are
+Copyright (c) 2026 AdelaSterias. All rights reserved.
+
+You may only look at them and color them inside the Little Worlds app.
+Without written permission from AdelaSterias you may NOT:
+  a) take the pictures out of the app or its files;
+  b) copy, print for others, publish, share, upload or sell the pictures, blank
+     or colored, whole or in part;
+  c) change them or make new works, products or characters from them;
+  d) use them in another app, book, website, video or product;
+  e) use them to train, test or guide artificial intelligence, or put them in a
+     data set.
+
+One exception: pictures that you or your child colored and saved with the app
+may be kept, printed and shown to family and friends, for private use and never
+for money.
+
+2. THE APPS
+Copyright (c) 2026 PhilipCripe (github.com/PhilipCripe).
+You may install and use the apps free of charge, for private use and for
+teaching. You may pass on the link to the official download page.
+You may not sell the apps, publish them elsewhere, change them, or take out and
+reuse their pictures, sounds, voices, lessons or code.
+
+3. WORK OF OTHERS
+Some parts belong to other people and keep their own licenses. Where those
+licenses allow more than this one, they apply to those parts:
+  - Little Worlds: animal sounds from Sonniss; music and some animal sounds
+    made with Stable Audio (Powered by Stability AI).
+  - Language Quacker: Piper voices SIWIS (CC BY 4.0), UPMC (CC BY-SA 4.0) and
+    CSS10 (CC0); Mozilla Common Voice 17 (CC0).
+Nothing here limits rights that the law gives you and that cannot be taken away.
+
+4. NO WARRANTY
+The apps are provided as they are, without any warranty, as far as the law
+allows. The language lessons have not been checked by a teacher.
+
+5. END
+If you break these terms, your permission to use the apps and pictures ends.

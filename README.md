@@ -16,7 +16,12 @@ Finished apps to download. Android 8.0 or newer, no ads, and they work without i
 - The language apps ask for the microphone, to practise speaking. Nothing said or written leaves the phone.
 - In Little Worlds, the save button puts a picture with the phone's photos.
 
-## Rights
-- The coloring books "Dewey the Water Cycle" and "While You Sleep" are © AdelaSterias, all rights reserved.
-- Voices in the language apps: AI-made speakers (Chatterbox), Piper with the SIWIS (CC BY 4.0), UPMC (CC BY-SA 4.0) and CSS10 (CC0) sets, and volunteers of Mozilla Common Voice 17 (CC0).
-- Voices, music and the pictures of animals, fruits and vegetables in Little Worlds were made with AI. Some animal sounds are licensed recordings.
+## License
+**The coloring book pictures may not be reused.** "Dewey the Water Cycle" and "While You Sleep" are © 2026 AdelaSterias, all rights reserved.
+Color them in the app; do not take them out, copy, publish, sell, change or use them for AI. Pictures your child colored may be kept and shown privately.
+
+The apps are free for private use and teaching. They may not be sold, published elsewhere or taken apart for their contents.
+The full terms are in [LICENSE.txt](LICENSE.txt). By downloading or using the apps you accept them.
+
+Parts made by others keep their own licenses: Piper voices SIWIS ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), UPMC ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and CSS10 (CC0),
+Mozilla Common Voice 17 (CC0), animal sounds from Sonniss, and music and some animal sounds made with Stable Audio (Powered by Stability AI).
